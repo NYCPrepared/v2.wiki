@@ -1,47 +1,47 @@
-*Volunteer Form
+#Volunteer Form
 - main nav
 - some copy goes here
 
-**About
+##About
 - Description
 - Name (input)
 - Email (input)
 - Password (input)
 - Repeat Password (input)
 
-**Knowledge
+##Knowledge
 - Description
-- *** Skills
+- ### Skills
   - Description
   - Skill list (autosuggest field, from badges)
--***Languages
+- ###Languages
   - Description
   - Language list (autocomplete)
 
-**Availability
+##Availability
 - Description
--***Weekdays
+- ###Weekdays
   - week list (checkbox)
--***Times
+- ###Times
   - time list (checkbox)
--***Boroughs
+- ###Boroughs
   - borough list (checkbox)
     
 
-**Resources
+##Resources
 - Description
--***Transportation
+- ###Transportation
   - vehicle list (checkbox)
--***Administrative (new name?)
+- ###Administrative (new name?)
 - Description
 - "I am also willing to offer housing for evacuees." (checkbox)
   - legal copy
 - "I can act as a collection space for donations." (checkbox)
   - legal copy
 
-**Profile
+##Profile
 - description (explain pseudonyms, optional)
--***Social
+- ###Social
   - Description
   - Social sites list (input, review)
     - Blog
@@ -49,6 +49,6 @@
     - Instagram
     - Tumblr
     - Facebook
--***Picture
+- ###Picture
   - Description (describe constraints)
   - Upload (upload file field)
