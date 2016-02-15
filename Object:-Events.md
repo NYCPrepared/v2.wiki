@@ -20,6 +20,7 @@
       - URL (input)
       - Instructions (textarea)
     - Link 2 (same as above)
+
 ##Volunteer Types
 - Description
 - Group 1
@@ -30,6 +31,7 @@
   - Badges offered (badge autocomplete)
   - Legal (checkbox? waiver of liability, image, or copyright)
 - Group 2 (same as above)
+
 ##Literature
 - Description
 - Literature 1
@@ -37,6 +39,7 @@
   - Link (input)
   - Upload (upload field)
 - Literature 2 (same as above)
+
 ##Social
 - Description
 - hashtag (input)
@@ -47,14 +50,18 @@
 
 #Event Review
 
+
 ##Internal Review
 - discuss
+
 ##Article
 - Description
 - Article (markdown textarea)
+
 ##Pictures
 - Description
 - Pictures (upload field)
+
 ##Team
 - Description
 - User 1
@@ -62,6 +69,7 @@
   - Notes (input) 
   - Badges offered (autocomplete)
 - User 2 (same as above)
+
 
 ##Discuss
 (what triggers event states?)
