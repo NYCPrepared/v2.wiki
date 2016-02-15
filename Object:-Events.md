@@ -1,5 +1,5 @@
-#Creating Events
-- ##About
+# Creating Events
+- ## About
   - Description
   - Status (read-only status)
   - Title (input)
@@ -19,7 +19,7 @@
         - URL (input)
         - Instructions (textarea)
       - Link 2 (same as above)
-- ##Volunteer Types
+- ## Volunteer Types
   - Description
   - Group 1
     - Role (input)
@@ -29,14 +29,14 @@
     - Badges offered (badge autocomplete)
     - Legal (checkbox? waiver of liability, image, or copyright)
   - Group 2 (same as above)
-- ##Literature
+- ## Literature
   - Description
   - Literature 1
     - Description (textarea)
     - Link (input)
     - Upload (upload field)
   - Literature 2 (same as above)
-- ##Social
+- ## Social
   - Description
   - hashtag (input)
 
@@ -45,15 +45,15 @@
 - later
 
 #Event Review
-- ##Internal Review
+- ## Internal Review
   - discuss
-- ##Article
+- ## Article
   - Description
   - Article (markdown textarea)
-- ##Pictures
+- ## Pictures
   - Description
   - Pictures (upload field)
-- ##Team
+- ## Team
   - Description
   - User 1
     - RSVP (toggle)
@@ -61,7 +61,7 @@
     - Badges offered (autocomplete)
   - User 2 (same as above)
 
-##Discuss
+## Discuss
 - what triggers event states
   - pending (
   - active: published (emails sent, visible)
