@@ -1,5 +1,5 @@
 #New Event
-[http://nycprepared.github.io/v2/dist/event.html](Prototype link)
+[Prototype link](http://nycprepared.github.io/v2/dist/event.html)
 
 ##About
 - Description
