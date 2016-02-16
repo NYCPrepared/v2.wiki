@@ -28,7 +28,7 @@
 #Event Council Meeting
 - goes thru event proposal backlog and yay/nay it
 
-#Event, read-only
+#Event, published
 - creator and organizer receive email confirmation
 - facebook, twitter, instagram, pinterest, email
 
@@ -38,7 +38,7 @@
 - email to volunteers (find friends)
 - email to potential volunteers (reconsider)
 
-#Event Review
+#Past Events
 
 ##Follow up questions
 - Was the event managed well? (5 stars)
@@ -61,11 +61,3 @@
   - Notes (input) 
   - Badges offered (autocomplete)
 - User 2 (same as above)
-
-
-##Discuss
-(what triggers event states?)
-- pending (
-- active: published (emails sent, visible)
-- cancelled: minimum criteria not met on time (back to pending, maybe?)
-- done (better name): with article, badges sent. failure and success, maybe? do we even have it?
