@@ -1,4 +1,4 @@
-#New Event
+#Event Proposal
 [Prototype link](http://nycprepared.github.io/v2/dist/event.html)
 
 ##About
@@ -7,6 +7,7 @@
 - Title (input)
 - picture (upload)
 - Goals (textarea: deliverable types, etc)
+- Purpose (for council, textarea)
 - When (calendar? range?)
 - Institution (autocomplete: more than one?)
 - Manager (me, who?)
@@ -24,15 +25,26 @@
 - Description
 - hashtag (input)
 
-#Event, read-only
+#Event Council Meeting
+- goes thru event proposal backlog and yay/nay it
 
-- later
+#Event, read-only
+- creator and organizer receive email confirmation
+- facebook, twitter, instagram, pinterest, email
+
+#Event volunteer matchup
+
+#event emergency (when quota is not met)
+- email to volunteers (find friends)
+- email to potential volunteers (reconsider)
 
 #Event Review
 
-
-##Internal Review
-- discuss
+##Follow up questions
+- Was the event managed well? (5 stars)
+- Was the event appropriate? (5 stars)
+- Issues raised (checkbox)
+- Recommendations (textarea)
 
 ##Article
 - Description
