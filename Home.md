@@ -1,5 +1,4 @@
 # Me:
-- 
 - make wordpress/buddypress work locally
 - turn v2 into a proper wordpress theme
 
